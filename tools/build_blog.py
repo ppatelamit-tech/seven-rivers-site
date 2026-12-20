@@ -132,7 +132,7 @@ if __name__ == "__main__":
 def build_sitemap():
     """Regenerate sitemap.xml from every served page."""
     pages = ["index.html", "home.html", "about.html", "philosophy.html", "services.html",
-             "fees.html", "telehealth.html", "faq.html", "contact.html", "blog/index.html"]
+             "fees.html", "telehealth.html", "faq.html", "contact.html", "notice-of-privacy-practices.html", "privacy.html", "terms.html", "blog/index.html"]
     pages += sorted("blog/" + os.path.basename(p) for p in glob.glob(os.path.join(BLOG, "*.html"))
                     if os.path.basename(p) != "index.html")
     today = date.today().isoformat()
